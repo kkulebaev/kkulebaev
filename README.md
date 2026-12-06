@@ -31,16 +31,17 @@
 - [orbit-todo](https://github.com/kkulebaev/orbit-todo) — todo app with Telegram bot and CLI clients sharing one REST API
 
 **Telegram & automation**
-- [x-tweet-tracker-api](https://github.com/kkulebaev/x-tweet-tracker-api) — Voyager: tracks X posts and forwards them to Telegram
+- Voyager — tracks X posts and forwards them to Telegram: [api](https://github.com/kkulebaev/x-tweet-tracker-api) · [bot](https://github.com/kkulebaev/x-tweet-tracker-bot) · [cron](https://github.com/kkulebaev/x-tweet-tracker-cron) · [forwarder](https://github.com/kkulebaev/x-tweet-tracker-forwarder) · [ui](https://github.com/kkulebaev/x-tweet-tracker-ui)
 - [birthday-reminder-bot](https://github.com/kkulebaev/birthday-reminder-bot) — calm Telegram assistant for birthdays and important dates
 - [tg-tail](https://github.com/kkulebaev/tg-tail) — `tail -f` for Telegram channels, archived to PostgreSQL
-- [price-parser](https://github.com/kkulebaev/price-parser) — scheduled price tracking with history
+- [tgstat-to-ads](https://github.com/kkulebaev/tgstat-to-ads) — weekly TGStat stats turned into a Telegram post
+- [telegram-notify-service](https://github.com/kkulebaev/telegram-notify-service) — tiny Go HTTP service for sending Telegram notifications
 
 **Tools**
 - [tv-cast](https://github.com/kkulebaev/tv-cast) — cast local movies to Chromecast / Google TV with on-the-fly transcoding
 - [claude-code-limits-extension](https://github.com/kkulebaev/claude-code-limits-extension) — GNOME Shell extension showing Claude Code usage
 - [upptime](https://github.com/kkulebaev/upptime) — uptime monitor and status page for my projects
-- [resume](https://github.com/kkulebaev/resume) — my resume as a CLI
+- dotfiles — [zsh](https://github.com/kkulebaev/zsh-config) · [tmux](https://github.com/kkulebaev/tmux-config) · [kitty](https://github.com/kkulebaev/kitty-config)
 
 ## 📊 Stats
 
