@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:42b883,100:3178c6&height=180&section=header&text=Konstantin%20Kulebaev&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer&descAlignY=58&descSize=18" alt="Konstantin Kulebaev"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:42b883,100:3178c6&height=220&section=header&text=Konstantin%20Kulebaev&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Software%20Engineer&descAlignY=52&descSize=18" alt="Konstantin Kulebaev"/>
 </p>
 
 <p align="center">
