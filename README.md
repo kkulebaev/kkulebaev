@@ -46,7 +46,8 @@
 ## 📊 Stats
 
 <p align="center">
-  <img src="./metrics.svg" alt="GitHub metrics"/>
+  <img src="./metrics-activity.svg" alt="GitHub activity" width="49%"/>
+  <img src="./metrics-languages.svg" alt="Most used languages" width="49%"/>
 </p>
 
 <p align="center">
