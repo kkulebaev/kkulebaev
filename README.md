@@ -12,7 +12,7 @@
   <a href="https://kkulebaev.dev"><img src="https://img.shields.io/badge/kkulebaev.dev-portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://x.com/kkulebaev"><img src="https://img.shields.io/badge/@kkulebaev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://kkulebaev.github.io/upptime/"><img src="https://img.shields.io/badge/status-page-2EA043?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status page"/></a>
-  <img src="https://komarev.com/ghpvc/?username=kkulebaev&style=for-the-badge&color=3178c6&label=profile+views" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=kkulebaev&base=5000&style=for-the-badge&color=3178c6&label=profile+views" alt="Profile views"/>
 </p>
 
 ## 🧰 Stack
