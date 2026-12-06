@@ -46,21 +46,7 @@
 ## 📊 Stats
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kkulebaev/kkulebaev/main/profile-summary-card-output/github_dark/0-profile-details.svg"/>
-    <img src="https://raw.githubusercontent.com/kkulebaev/kkulebaev/main/profile-summary-card-output/default/0-profile-details.svg" alt="Profile details"/>
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kkulebaev/kkulebaev/main/profile-summary-card-output/github_dark/3-stats.svg"/>
-    <img src="https://raw.githubusercontent.com/kkulebaev/kkulebaev/main/profile-summary-card-output/default/3-stats.svg" alt="GitHub stats" height="170"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kkulebaev/kkulebaev/main/profile-summary-card-output/github_dark/2-most-commit-language.svg"/>
-    <img src="https://raw.githubusercontent.com/kkulebaev/kkulebaev/main/profile-summary-card-output/default/2-most-commit-language.svg" alt="Most commit language" height="170"/>
-  </picture>
+  <img src="./metrics.svg" alt="GitHub metrics"/>
 </p>
 
 <p align="center">

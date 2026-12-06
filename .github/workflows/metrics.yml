@@ -27,5 +27,3 @@ jobs:
           plugin_languages_details: percentage
           plugin_languages_limit: 8
           plugin_languages_ignored: html, css, shell, dockerfile, makefile
-          plugin_habits: yes
-          plugin_habits_facts: yes
