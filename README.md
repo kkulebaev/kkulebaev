@@ -18,7 +18,7 @@
 ## 🧰 Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,vue,react,astro,vite,tailwind,vitest,pnpm,bun,nodejs,go,postgres,redis,prisma,nginx,bash,docker,linux,git,grafana,sentry&perline=11" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,go,bash,vue,react,astro,vite,tailwind,vitest,pnpm,bun,nodejs,postgres,redis,prisma,nginx,docker,linux,git,grafana,sentry&perline=11" alt="Tech stack"/>
 </p>
 
 ## 🚀 Projects
