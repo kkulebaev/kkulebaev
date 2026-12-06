@@ -18,7 +18,7 @@ jobs:
           filename: metrics.svg
           config_timezone: Asia/Tbilisi
           config_display: large
-          base: header, activity, community, repositories, metadata
+          base: header, activity, metadata
           repositories_affiliations: owner
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
@@ -28,8 +28,4 @@ jobs:
           plugin_languages_limit: 8
           plugin_languages_ignored: html, css, shell, dockerfile, makefile
           plugin_habits: yes
-          plugin_habits_charts: yes
           plugin_habits_facts: yes
-          plugin_achievements: yes
-          plugin_achievements_threshold: B
-          plugin_achievements_display: compact
