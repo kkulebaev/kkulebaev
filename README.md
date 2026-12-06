@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://kkulebaev.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=42B883&center=true&vCenter=true&width=560&lines=Vue+%2B+TypeScript+web+apps;Telegram+bots+and+automations;Small+backends+on+Hono%2C+Go+and+Postgres;Shipping+side+projects+to+Railway" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=42B883&center=true&vCenter=true&width=560&lines=Vue+%2B+TypeScript+web+apps;Telegram+bots+and+automations;Backends+on+Hono%2C+Go+and+Postgres;Shipping+side+projects+to+Railway" alt="Typing intro"/>
   </a>
 </p>
 
